@@ -1,0 +1,13 @@
+{
+	"extends": ["@tsconfig/strictest/tsconfig", "@tsconfig/node16/tsconfig"],
+	"compilerOptions": {
+		"target": "es2017",
+		"module": "commonjs",
+		"lib": ["esnext"],
+		"noEmit": true,
+		"resolveJsonModule": true,
+		"exactOptionalPropertyTypes": false,
+		"allowImportingTsExtensions": true
+	},
+	"include": ["./src/**/*", "__test__/**/*", "bin/**/*"]
+}
